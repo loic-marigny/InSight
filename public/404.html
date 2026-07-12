@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>InSight</title>
+    <script>
+      const { pathname, search, hash } = window.location;
+      const segments = pathname.split("/");
+      const repo = segments.length > 1 ? segments[1] : "";
+      const base = repo ? `/${repo}/` : "/";
+      const route = pathname.startsWith(base) ? pathname.slice(base.length) : "";
+      const target = `${base}?p=${encodeURIComponent(route)}${search ? `&q=${encodeURIComponent(search.slice(1))}` : ""}${hash || ""}`;
+      window.location.replace(target);
+    </script>
+  </head>
+  <body></body>
+</html>

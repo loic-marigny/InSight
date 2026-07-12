@@ -9,7 +9,7 @@
       content="InSight, démonstration légère de visualisation de données GMAO assistée par LLM."
     />
     <meta name="author" content="Loïc Marigny" />
-    <link rel="icon" href="/enedis.png" />
+    <link rel="icon" href="%BASE_URL%enedis.png" />
 
     <meta property="og:title" content="InSight" />
     <meta
@@ -21,6 +21,19 @@
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <script>
+      (function () {
+        const url = new URL(window.location.href);
+        const route = url.searchParams.get("p");
+        if (!route) return;
+
+        const query = url.searchParams.get("q");
+        const cleanBase = window.location.pathname;
+        const basePath = cleanBase.endsWith("/") ? cleanBase : `${cleanBase}/`;
+        const target = `${basePath}${route}${query ? `?${query}` : ""}${window.location.hash || ""}`;
+        window.history.replaceState(null, "", target);
+      })();
+    </script>
   </head>
 
   <body>
