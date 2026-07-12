@@ -2,6 +2,8 @@ import { canonicalSchema } from "@/lib/dataset-catalog";
 import { getFallbackRows } from "@/lib/demo-fallback-data";
 import type { Table } from "@/lib/schema";
 
+const baseUrl = import.meta.env.BASE_URL || "/";
+
 export async function fetchSchema(): Promise<Table[]> {
   return canonicalSchema;
 }
@@ -11,7 +13,7 @@ export async function fetchTableData(
   options?: { limit?: number; orderBy?: string; ascending?: boolean }
 ): Promise<Record<string, unknown>[]> {
   try {
-    const response = await fetch(`/demo-data/${tableName}.json`);
+    const response = await fetch(`${baseUrl}demo-data/${tableName}.json`);
     if (!response.ok) {
       throw new Error(`Demo data fetch failed for ${tableName}`);
     }
