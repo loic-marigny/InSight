@@ -1,0 +1,12 @@
+# Copy this file to .dev.vars if you need local-only Worker variables.
+# The Workers AI binding is configured in wrangler.jsonc.
+
+# Optional override for the default model:
+# AI_MODEL=@cf/openai/gpt-oss-20b
+
+# Optional demo quotas:
+# DAILY_LLM_REQUEST_LIMIT=30
+# DAILY_IP_LLM_REQUEST_LIMIT=8
+
+# Optional CORS allowlist:
+# ALLOWED_ORIGINS=http://localhost:8080,http://127.0.0.1:8080

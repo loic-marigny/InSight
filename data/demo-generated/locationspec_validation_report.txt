@@ -1,0 +1,5 @@
+Seed: 20260711
+Rows generated: 114
+Validation errors: 0
+Locations covered: 24
+All validation checks passed.

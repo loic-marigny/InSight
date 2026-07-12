@@ -1,0 +1,6 @@
+Seed: 20260711
+Rows generated: 180
+Validation errors: 0
+Status counts: {"CANCELLED": 5, "COMPLETED": 172, "IN_PROGRESS": 1, "OPEN": 0, "PLANNED": 2}
+Type counts: {"CALIBRATION": 19, "CORRECTIVE": 67, "INSPECTION": 26, "PREVENTIVE": 68}
+All validation checks passed.

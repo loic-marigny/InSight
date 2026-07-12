@@ -1,0 +1,5 @@
+Seed: 20260711
+Rows generated: 40
+Validation errors: 0
+Type counts: {"Building": 6, "Factory": 1, "ProductionLine": 7, "Workshop": 6, "Workstation": 16, "Zone": 4}
+All validation checks passed.

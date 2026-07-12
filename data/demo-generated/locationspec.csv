@@ -1,0 +1,115 @@
+﻿locationspec_id,location_id,spec_name,spec_value,unit,data_type,updated_at
+1,1,site_area,265000,m²,DECIMAL,2026-06-30
+2,1,built_area,175200,m²,DECIMAL,2026-06-30
+3,1,opening_year,2008,,INTEGER,2026-06-30
+4,1,employee_count,2450,employees,INTEGER,2026-06-30
+5,1,annual_production_capacity,220000,vehicles/year,INTEGER,2026-06-30
+6,1,shift_pattern,3x8,,TEXT,2026-06-30
+7,2,floor_area,28500,m²,DECIMAL,2026-06-30
+8,2,construction_year,2008,,INTEGER,2026-06-30
+9,2,employee_capacity,360,employees,INTEGER,2026-06-30
+10,2,annual_energy_consumption,18400,MWh/year,DECIMAL,2026-06-30
+11,2,fire_risk_level,MEDIUM,,TEXT,2026-06-30
+12,3,floor_area,34200,m²,DECIMAL,2026-06-30
+13,3,construction_year,2009,,INTEGER,2026-06-30
+14,3,employee_capacity,470,employees,INTEGER,2026-06-30
+15,3,annual_energy_consumption,22700,MWh/year,DECIMAL,2026-06-30
+16,3,fire_risk_level,HIGH,,TEXT,2026-06-30
+17,4,floor_area,21800,m²,DECIMAL,2026-06-30
+18,4,construction_year,2010,,INTEGER,2026-06-30
+19,4,employee_capacity,270,employees,INTEGER,2026-06-30
+20,4,annual_energy_consumption,31500,MWh/year,DECIMAL,2026-06-30
+21,4,fire_risk_level,HIGH,,TEXT,2026-06-30
+22,5,floor_area,46800,m²,DECIMAL,2026-06-30
+23,5,construction_year,2011,,INTEGER,2026-06-30
+24,5,employee_capacity,1050,employees,INTEGER,2026-06-30
+25,5,annual_energy_consumption,16800,MWh/year,DECIMAL,2026-06-30
+26,5,fire_risk_level,MEDIUM,,TEXT,2026-06-30
+27,6,floor_area,31500,m²,DECIMAL,2026-06-30
+28,6,construction_year,2012,,INTEGER,2026-06-30
+29,6,employee_capacity,210,employees,INTEGER,2026-06-30
+30,6,annual_energy_consumption,6200,MWh/year,DECIMAL,2026-06-30
+31,6,fire_risk_level,MEDIUM,,TEXT,2026-06-30
+32,7,floor_area,12400,m²,DECIMAL,2026-06-30
+33,7,construction_year,2008,,INTEGER,2026-06-30
+34,7,employee_capacity,90,employees,INTEGER,2026-06-30
+35,7,annual_energy_consumption,5400,MWh/year,DECIMAL,2026-06-30
+36,7,fire_risk_level,HIGH,,TEXT,2026-06-30
+37,8,employee_count_per_shift,115,employees,INTEGER,2026-06-30
+38,8,operating_hours_per_day,21,hours/day,DECIMAL,2026-06-30
+39,8,safety_risk_level,HIGH,,TEXT,2026-06-30
+40,8,supervisor_team,Stamping Operations,,TEXT,2026-06-30
+41,9,employee_count_per_shift,145,employees,INTEGER,2026-06-30
+42,9,operating_hours_per_day,22,hours/day,DECIMAL,2026-06-30
+43,9,safety_risk_level,HIGH,,TEXT,2026-06-30
+44,9,supervisor_team,Body Manufacturing,,TEXT,2026-06-30
+45,10,employee_count_per_shift,86,employees,INTEGER,2026-06-30
+46,10,operating_hours_per_day,22,hours/day,DECIMAL,2026-06-30
+47,10,safety_risk_level,HIGH,,TEXT,2026-06-30
+48,10,supervisor_team,Paint Operations,,TEXT,2026-06-30
+49,11,employee_count_per_shift,620,employees,INTEGER,2026-06-30
+50,11,operating_hours_per_day,21,hours/day,DECIMAL,2026-06-30
+51,11,safety_risk_level,MEDIUM,,TEXT,2026-06-30
+52,11,supervisor_team,Final Assembly,,TEXT,2026-06-30
+53,12,employee_count_per_shift,92,employees,INTEGER,2026-06-30
+54,12,operating_hours_per_day,20,hours/day,DECIMAL,2026-06-30
+55,12,safety_risk_level,MEDIUM,,TEXT,2026-06-30
+56,12,supervisor_team,Plant Logistics,,TEXT,2026-06-30
+57,13,employee_count_per_shift,34,employees,INTEGER,2026-06-30
+58,13,operating_hours_per_day,24,hours/day,DECIMAL,2026-06-30
+59,13,safety_risk_level,HIGH,,TEXT,2026-06-30
+60,13,supervisor_team,Utilities Operations,,TEXT,2026-06-30
+61,14,production_family,Body panels,,TEXT,2026-06-30
+62,14,nominal_capacity,620,parts/hour,DECIMAL,2026-06-30
+63,14,target_availability,92.5,%,DECIMAL,2026-06-30
+64,14,operating_hours_per_day,21,hours/day,DECIMAL,2026-06-30
+65,14,employee_count_per_shift,34,employees,INTEGER,2026-06-30
+66,14,commissioning_year,2012,,INTEGER,2026-06-30
+67,15,production_family,Structural parts,,TEXT,2026-06-30
+68,15,nominal_capacity,480,parts/hour,DECIMAL,2026-06-30
+69,15,target_availability,91,%,DECIMAL,2026-06-30
+70,15,operating_hours_per_day,19,hours/day,DECIMAL,2026-06-30
+71,15,employee_count_per_shift,29,employees,INTEGER,2026-06-30
+72,15,commissioning_year,2015,,INTEGER,2026-06-30
+73,16,production_family,Welded body shells,,TEXT,2026-06-30
+74,16,nominal_capacity,58,bodies/hour,DECIMAL,2026-06-30
+75,16,target_availability,94,%,DECIMAL,2026-06-30
+76,16,operating_hours_per_day,22,hours/day,DECIMAL,2026-06-30
+77,16,employee_count_per_shift,41,employees,INTEGER,2026-06-30
+78,16,commissioning_year,2018,,INTEGER,2026-06-30
+79,17,production_family,Welded body shells,,TEXT,2026-06-30
+80,17,nominal_capacity,52,bodies/hour,DECIMAL,2026-06-30
+81,17,target_availability,93,%,DECIMAL,2026-06-30
+82,17,operating_hours_per_day,20,hours/day,DECIMAL,2026-06-30
+83,17,employee_count_per_shift,38,employees,INTEGER,2026-06-30
+84,17,commissioning_year,2014,,INTEGER,2026-06-30
+85,18,production_family,Painted vehicle bodies,,TEXT,2026-06-30
+86,18,nominal_capacity,55,vehicles/hour,DECIMAL,2026-06-30
+87,18,target_availability,95,%,DECIMAL,2026-06-30
+88,18,operating_hours_per_day,22,hours/day,DECIMAL,2026-06-30
+89,18,employee_count_per_shift,52,employees,INTEGER,2026-06-30
+90,18,commissioning_year,2019,,INTEGER,2026-06-30
+91,19,production_family,Completed vehicles,,TEXT,2026-06-30
+92,19,nominal_capacity,57,vehicles/hour,DECIMAL,2026-06-30
+93,19,target_availability,93.5,%,DECIMAL,2026-06-30
+94,19,operating_hours_per_day,21,hours/day,DECIMAL,2026-06-30
+95,19,employee_count_per_shift,285,employees,INTEGER,2026-06-30
+96,19,commissioning_year,2016,,INTEGER,2026-06-30
+97,20,production_family,Completed vehicles,,TEXT,2026-06-30
+98,20,nominal_capacity,53,vehicles/hour,DECIMAL,2026-06-30
+99,20,target_availability,92,%,DECIMAL,2026-06-30
+100,20,operating_hours_per_day,20,hours/day,DECIMAL,2026-06-30
+101,20,employee_count_per_shift,260,employees,INTEGER,2026-06-30
+102,20,commissioning_year,2013,,INTEGER,2026-06-30
+103,21,floor_area,5600,m²,DECIMAL,2026-06-25
+104,21,operating_hours_per_day,20,hours/day,DECIMAL,2026-06-25
+105,21,restricted_access,false,,BOOLEAN,2026-06-25
+106,22,floor_area,4900,m²,DECIMAL,2026-06-25
+107,22,operating_hours_per_day,18,hours/day,DECIMAL,2026-06-25
+108,22,restricted_access,false,,BOOLEAN,2026-06-25
+109,23,floor_area,1800,m²,DECIMAL,2026-06-25
+110,23,operating_hours_per_day,24,hours/day,DECIMAL,2026-06-25
+111,23,restricted_access,true,,BOOLEAN,2026-06-25
+112,24,floor_area,1450,m²,DECIMAL,2026-06-25
+113,24,operating_hours_per_day,24,hours/day,DECIMAL,2026-06-25
+114,24,restricted_access,true,,BOOLEAN,2026-06-25

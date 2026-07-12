@@ -1,0 +1,6 @@
+Seed: 20260711
+Rows generated: 525
+Validation errors: 0
+Assets covered: 75
+Specs per asset: 7
+All validation checks passed.

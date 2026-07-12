@@ -1,0 +1,282 @@
+[
+  {
+    "location_id": 1,
+    "parent_location_id": null,
+    "name": "AutoMotion Lyon Plant",
+    "type": "Factory",
+    "status": "Active"
+  },
+  {
+    "location_id": 2,
+    "parent_location_id": 1,
+    "name": "Stamping Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 3,
+    "parent_location_id": 1,
+    "name": "Body Shop Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 4,
+    "parent_location_id": 1,
+    "name": "Paint Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 5,
+    "parent_location_id": 1,
+    "name": "Final Assembly Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 6,
+    "parent_location_id": 1,
+    "name": "Logistics Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 7,
+    "parent_location_id": 1,
+    "name": "Utilities Building",
+    "type": "Building",
+    "status": "Active"
+  },
+  {
+    "location_id": 8,
+    "parent_location_id": 2,
+    "name": "Press Workshop",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 9,
+    "parent_location_id": 3,
+    "name": "Welding Workshop",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 10,
+    "parent_location_id": 4,
+    "name": "Paint Workshop",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 11,
+    "parent_location_id": 5,
+    "name": "Assembly Workshop",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 12,
+    "parent_location_id": 6,
+    "name": "Warehouse",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 13,
+    "parent_location_id": 7,
+    "name": "Energy Center",
+    "type": "Workshop",
+    "status": "Active"
+  },
+  {
+    "location_id": 14,
+    "parent_location_id": 8,
+    "name": "Press Line 1",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 15,
+    "parent_location_id": 8,
+    "name": "Press Line 2",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 16,
+    "parent_location_id": 9,
+    "name": "Body Line A",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 17,
+    "parent_location_id": 9,
+    "name": "Body Line B",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 18,
+    "parent_location_id": 10,
+    "name": "Paint Line 1",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 19,
+    "parent_location_id": 11,
+    "name": "Assembly Line 1",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 20,
+    "parent_location_id": 11,
+    "name": "Assembly Line 2",
+    "type": "ProductionLine",
+    "status": "Active"
+  },
+  {
+    "location_id": 21,
+    "parent_location_id": 6,
+    "name": "Receiving Zone",
+    "type": "Zone",
+    "status": "Active"
+  },
+  {
+    "location_id": 22,
+    "parent_location_id": 6,
+    "name": "Shipping Zone",
+    "type": "Zone",
+    "status": "Active"
+  },
+  {
+    "location_id": 23,
+    "parent_location_id": 7,
+    "name": "Compressor Zone",
+    "type": "Zone",
+    "status": "Active"
+  },
+  {
+    "location_id": 24,
+    "parent_location_id": 7,
+    "name": "Electrical Zone",
+    "type": "Zone",
+    "status": "Active"
+  },
+  {
+    "location_id": 25,
+    "parent_location_id": 14,
+    "name": "Press Station 01",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 26,
+    "parent_location_id": 14,
+    "name": "Press Station 02",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 27,
+    "parent_location_id": 15,
+    "name": "Press Station 03",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 28,
+    "parent_location_id": 15,
+    "name": "Press Station 04",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 29,
+    "parent_location_id": 16,
+    "name": "Robot Cell A1",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 30,
+    "parent_location_id": 16,
+    "name": "Robot Cell A2",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 31,
+    "parent_location_id": 17,
+    "name": "Robot Cell B1",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 32,
+    "parent_location_id": 17,
+    "name": "Robot Cell B2",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 33,
+    "parent_location_id": 18,
+    "name": "Paint Booth 1",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 34,
+    "parent_location_id": 18,
+    "name": "Paint Booth 2",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 35,
+    "parent_location_id": 19,
+    "name": "Trim Station",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 36,
+    "parent_location_id": 19,
+    "name": "Dashboard Station",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 37,
+    "parent_location_id": 20,
+    "name": "Door Assembly Station",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 38,
+    "parent_location_id": 20,
+    "name": "Final Inspection Station",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 39,
+    "parent_location_id": 21,
+    "name": "Receiving Dock 1",
+    "type": "Workstation",
+    "status": "Active"
+  },
+  {
+    "location_id": 40,
+    "parent_location_id": 22,
+    "name": "Shipping Dock 1",
+    "type": "Workstation",
+    "status": "Inactive"
+  }
+]

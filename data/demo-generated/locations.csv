@@ -1,0 +1,41 @@
+﻿location_id,parent_location_id,name,type,status
+1,,AutoMotion Lyon Plant,Factory,Active
+2,1,Stamping Building,Building,Active
+3,1,Body Shop Building,Building,Active
+4,1,Paint Building,Building,Active
+5,1,Final Assembly Building,Building,Active
+6,1,Logistics Building,Building,Active
+7,1,Utilities Building,Building,Active
+8,2,Press Workshop,Workshop,Active
+9,3,Welding Workshop,Workshop,Active
+10,4,Paint Workshop,Workshop,Active
+11,5,Assembly Workshop,Workshop,Active
+12,6,Warehouse,Workshop,Active
+13,7,Energy Center,Workshop,Active
+14,8,Press Line 1,ProductionLine,Active
+15,8,Press Line 2,ProductionLine,Active
+16,9,Body Line A,ProductionLine,Active
+17,9,Body Line B,ProductionLine,Active
+18,10,Paint Line 1,ProductionLine,Active
+19,11,Assembly Line 1,ProductionLine,Active
+20,11,Assembly Line 2,ProductionLine,Active
+21,6,Receiving Zone,Zone,Active
+22,6,Shipping Zone,Zone,Active
+23,7,Compressor Zone,Zone,Active
+24,7,Electrical Zone,Zone,Active
+25,14,Press Station 01,Workstation,Active
+26,14,Press Station 02,Workstation,Active
+27,15,Press Station 03,Workstation,Active
+28,15,Press Station 04,Workstation,Active
+29,16,Robot Cell A1,Workstation,Active
+30,16,Robot Cell A2,Workstation,Active
+31,17,Robot Cell B1,Workstation,Active
+32,17,Robot Cell B2,Workstation,Active
+33,18,Paint Booth 1,Workstation,Active
+34,18,Paint Booth 2,Workstation,Active
+35,19,Trim Station,Workstation,Active
+36,19,Dashboard Station,Workstation,Active
+37,20,Door Assembly Station,Workstation,Active
+38,20,Final Inspection Station,Workstation,Active
+39,21,Receiving Dock 1,Workstation,Active
+40,22,Shipping Dock 1,Workstation,Inactive

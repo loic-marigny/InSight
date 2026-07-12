@@ -1,0 +1,7 @@
+Code Poste;disp-retenue-huile;grille simple-complexe;mur pare-feu;enceinte;neutre-hta
+G.CAI;0;1;0;1;1
+G.CAI;1;0;0;1;1
+FEIGN;1;1;0;0;1
+FOYAU;0;0;1;0;0
+FOYAU;1;1;0;0;0
+CAUDR;1;1;0;0;0

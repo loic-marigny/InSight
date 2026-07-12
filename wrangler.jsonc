@@ -1,0 +1,39 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "data-weaver-api",
+	"main": "worker/src/index.ts",
+	"compatibility_date": "2026-07-11",
+	"ai": {
+		"binding": "AI"
+	},
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "QUOTA_LIMITER",
+				"class_name": "LlmQuotaLimiter"
+			}
+		]
+	},
+	"migrations": [
+		{
+			"tag": "v1",
+			"new_sqlite_classes": [
+				"LlmQuotaLimiter"
+			]
+		}
+	],
+	"vars": {
+		"AI_MODEL": "@cf/openai/gpt-oss-20b",
+		"DAILY_LLM_REQUEST_LIMIT": "30",
+		"DAILY_IP_LLM_REQUEST_LIMIT": "8",
+		"ALLOWED_ORIGINS": "https://loic-marigny.github.io/InSight/"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "data-weaver-demo",
+			"database_id": "fdfeb3e4-fc41-4935-b345-d765dfa38126",
+			"remote": true
+		}
+	]
+}

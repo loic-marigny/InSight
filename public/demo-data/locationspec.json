@@ -1,0 +1,1028 @@
+[
+  {
+    "locationspec_id": 1,
+    "location_id": 1,
+    "spec_name": "site_area",
+    "spec_value": "265000",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 2,
+    "location_id": 1,
+    "spec_name": "built_area",
+    "spec_value": "175200",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 3,
+    "location_id": 1,
+    "spec_name": "opening_year",
+    "spec_value": "2008",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 4,
+    "location_id": 1,
+    "spec_name": "employee_count",
+    "spec_value": "2450",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 5,
+    "location_id": 1,
+    "spec_name": "annual_production_capacity",
+    "spec_value": "220000",
+    "unit": "vehicles/year",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 6,
+    "location_id": 1,
+    "spec_name": "shift_pattern",
+    "spec_value": "3x8",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 7,
+    "location_id": 2,
+    "spec_name": "floor_area",
+    "spec_value": "28500",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 8,
+    "location_id": 2,
+    "spec_name": "construction_year",
+    "spec_value": "2008",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 9,
+    "location_id": 2,
+    "spec_name": "employee_capacity",
+    "spec_value": "360",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 10,
+    "location_id": 2,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "18400",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 11,
+    "location_id": 2,
+    "spec_name": "fire_risk_level",
+    "spec_value": "MEDIUM",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 12,
+    "location_id": 3,
+    "spec_name": "floor_area",
+    "spec_value": "34200",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 13,
+    "location_id": 3,
+    "spec_name": "construction_year",
+    "spec_value": "2009",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 14,
+    "location_id": 3,
+    "spec_name": "employee_capacity",
+    "spec_value": "470",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 15,
+    "location_id": 3,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "22700",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 16,
+    "location_id": 3,
+    "spec_name": "fire_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 17,
+    "location_id": 4,
+    "spec_name": "floor_area",
+    "spec_value": "21800",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 18,
+    "location_id": 4,
+    "spec_name": "construction_year",
+    "spec_value": "2010",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 19,
+    "location_id": 4,
+    "spec_name": "employee_capacity",
+    "spec_value": "270",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 20,
+    "location_id": 4,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "31500",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 21,
+    "location_id": 4,
+    "spec_name": "fire_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 22,
+    "location_id": 5,
+    "spec_name": "floor_area",
+    "spec_value": "46800",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 23,
+    "location_id": 5,
+    "spec_name": "construction_year",
+    "spec_value": "2011",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 24,
+    "location_id": 5,
+    "spec_name": "employee_capacity",
+    "spec_value": "1050",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 25,
+    "location_id": 5,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "16800",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 26,
+    "location_id": 5,
+    "spec_name": "fire_risk_level",
+    "spec_value": "MEDIUM",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 27,
+    "location_id": 6,
+    "spec_name": "floor_area",
+    "spec_value": "31500",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 28,
+    "location_id": 6,
+    "spec_name": "construction_year",
+    "spec_value": "2012",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 29,
+    "location_id": 6,
+    "spec_name": "employee_capacity",
+    "spec_value": "210",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 30,
+    "location_id": 6,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "6200",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 31,
+    "location_id": 6,
+    "spec_name": "fire_risk_level",
+    "spec_value": "MEDIUM",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 32,
+    "location_id": 7,
+    "spec_name": "floor_area",
+    "spec_value": "12400",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 33,
+    "location_id": 7,
+    "spec_name": "construction_year",
+    "spec_value": "2008",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 34,
+    "location_id": 7,
+    "spec_name": "employee_capacity",
+    "spec_value": "90",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 35,
+    "location_id": 7,
+    "spec_name": "annual_energy_consumption",
+    "spec_value": "5400",
+    "unit": "MWh/year",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 36,
+    "location_id": 7,
+    "spec_name": "fire_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 37,
+    "location_id": 8,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "115",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 38,
+    "location_id": 8,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "21",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 39,
+    "location_id": 8,
+    "spec_name": "safety_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 40,
+    "location_id": 8,
+    "spec_name": "supervisor_team",
+    "spec_value": "Stamping Operations",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 41,
+    "location_id": 9,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "145",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 42,
+    "location_id": 9,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "22",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 43,
+    "location_id": 9,
+    "spec_name": "safety_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 44,
+    "location_id": 9,
+    "spec_name": "supervisor_team",
+    "spec_value": "Body Manufacturing",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 45,
+    "location_id": 10,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "86",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 46,
+    "location_id": 10,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "22",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 47,
+    "location_id": 10,
+    "spec_name": "safety_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 48,
+    "location_id": 10,
+    "spec_name": "supervisor_team",
+    "spec_value": "Paint Operations",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 49,
+    "location_id": 11,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "620",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 50,
+    "location_id": 11,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "21",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 51,
+    "location_id": 11,
+    "spec_name": "safety_risk_level",
+    "spec_value": "MEDIUM",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 52,
+    "location_id": 11,
+    "spec_name": "supervisor_team",
+    "spec_value": "Final Assembly",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 53,
+    "location_id": 12,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "92",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 54,
+    "location_id": 12,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "20",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 55,
+    "location_id": 12,
+    "spec_name": "safety_risk_level",
+    "spec_value": "MEDIUM",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 56,
+    "location_id": 12,
+    "spec_name": "supervisor_team",
+    "spec_value": "Plant Logistics",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 57,
+    "location_id": 13,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "34",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 58,
+    "location_id": 13,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "24",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 59,
+    "location_id": 13,
+    "spec_name": "safety_risk_level",
+    "spec_value": "HIGH",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 60,
+    "location_id": 13,
+    "spec_name": "supervisor_team",
+    "spec_value": "Utilities Operations",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 61,
+    "location_id": 14,
+    "spec_name": "production_family",
+    "spec_value": "Body panels",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 62,
+    "location_id": 14,
+    "spec_name": "nominal_capacity",
+    "spec_value": "620",
+    "unit": "parts/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 63,
+    "location_id": 14,
+    "spec_name": "target_availability",
+    "spec_value": "92.5",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 64,
+    "location_id": 14,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "21",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 65,
+    "location_id": 14,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "34",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 66,
+    "location_id": 14,
+    "spec_name": "commissioning_year",
+    "spec_value": "2012",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 67,
+    "location_id": 15,
+    "spec_name": "production_family",
+    "spec_value": "Structural parts",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 68,
+    "location_id": 15,
+    "spec_name": "nominal_capacity",
+    "spec_value": "480",
+    "unit": "parts/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 69,
+    "location_id": 15,
+    "spec_name": "target_availability",
+    "spec_value": "91",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 70,
+    "location_id": 15,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "19",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 71,
+    "location_id": 15,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "29",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 72,
+    "location_id": 15,
+    "spec_name": "commissioning_year",
+    "spec_value": "2015",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 73,
+    "location_id": 16,
+    "spec_name": "production_family",
+    "spec_value": "Welded body shells",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 74,
+    "location_id": 16,
+    "spec_name": "nominal_capacity",
+    "spec_value": "58",
+    "unit": "bodies/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 75,
+    "location_id": 16,
+    "spec_name": "target_availability",
+    "spec_value": "94",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 76,
+    "location_id": 16,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "22",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 77,
+    "location_id": 16,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "41",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 78,
+    "location_id": 16,
+    "spec_name": "commissioning_year",
+    "spec_value": "2018",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 79,
+    "location_id": 17,
+    "spec_name": "production_family",
+    "spec_value": "Welded body shells",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 80,
+    "location_id": 17,
+    "spec_name": "nominal_capacity",
+    "spec_value": "52",
+    "unit": "bodies/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 81,
+    "location_id": 17,
+    "spec_name": "target_availability",
+    "spec_value": "93",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 82,
+    "location_id": 17,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "20",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 83,
+    "location_id": 17,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "38",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 84,
+    "location_id": 17,
+    "spec_name": "commissioning_year",
+    "spec_value": "2014",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 85,
+    "location_id": 18,
+    "spec_name": "production_family",
+    "spec_value": "Painted vehicle bodies",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 86,
+    "location_id": 18,
+    "spec_name": "nominal_capacity",
+    "spec_value": "55",
+    "unit": "vehicles/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 87,
+    "location_id": 18,
+    "spec_name": "target_availability",
+    "spec_value": "95",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 88,
+    "location_id": 18,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "22",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 89,
+    "location_id": 18,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "52",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 90,
+    "location_id": 18,
+    "spec_name": "commissioning_year",
+    "spec_value": "2019",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 91,
+    "location_id": 19,
+    "spec_name": "production_family",
+    "spec_value": "Completed vehicles",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 92,
+    "location_id": 19,
+    "spec_name": "nominal_capacity",
+    "spec_value": "57",
+    "unit": "vehicles/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 93,
+    "location_id": 19,
+    "spec_name": "target_availability",
+    "spec_value": "93.5",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 94,
+    "location_id": 19,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "21",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 95,
+    "location_id": 19,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "285",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 96,
+    "location_id": 19,
+    "spec_name": "commissioning_year",
+    "spec_value": "2016",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 97,
+    "location_id": 20,
+    "spec_name": "production_family",
+    "spec_value": "Completed vehicles",
+    "unit": "",
+    "data_type": "TEXT",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 98,
+    "location_id": 20,
+    "spec_name": "nominal_capacity",
+    "spec_value": "53",
+    "unit": "vehicles/hour",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 99,
+    "location_id": 20,
+    "spec_name": "target_availability",
+    "spec_value": "92",
+    "unit": "%",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 100,
+    "location_id": 20,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "20",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 101,
+    "location_id": 20,
+    "spec_name": "employee_count_per_shift",
+    "spec_value": "260",
+    "unit": "employees",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 102,
+    "location_id": 20,
+    "spec_name": "commissioning_year",
+    "spec_value": "2013",
+    "unit": "",
+    "data_type": "INTEGER",
+    "updated_at": "2026-06-30"
+  },
+  {
+    "locationspec_id": 103,
+    "location_id": 21,
+    "spec_name": "floor_area",
+    "spec_value": "5600",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 104,
+    "location_id": 21,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "20",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 105,
+    "location_id": 21,
+    "spec_name": "restricted_access",
+    "spec_value": "false",
+    "unit": "",
+    "data_type": "BOOLEAN",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 106,
+    "location_id": 22,
+    "spec_name": "floor_area",
+    "spec_value": "4900",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 107,
+    "location_id": 22,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "18",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 108,
+    "location_id": 22,
+    "spec_name": "restricted_access",
+    "spec_value": "false",
+    "unit": "",
+    "data_type": "BOOLEAN",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 109,
+    "location_id": 23,
+    "spec_name": "floor_area",
+    "spec_value": "1800",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 110,
+    "location_id": 23,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "24",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 111,
+    "location_id": 23,
+    "spec_name": "restricted_access",
+    "spec_value": "true",
+    "unit": "",
+    "data_type": "BOOLEAN",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 112,
+    "location_id": 24,
+    "spec_name": "floor_area",
+    "spec_value": "1450",
+    "unit": "m²",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 113,
+    "location_id": 24,
+    "spec_name": "operating_hours_per_day",
+    "spec_value": "24",
+    "unit": "hours/day",
+    "data_type": "DECIMAL",
+    "updated_at": "2026-06-25"
+  },
+  {
+    "locationspec_id": 114,
+    "location_id": 24,
+    "spec_name": "restricted_access",
+    "spec_value": "true",
+    "unit": "",
+    "data_type": "BOOLEAN",
+    "updated_at": "2026-06-25"
+  }
+]

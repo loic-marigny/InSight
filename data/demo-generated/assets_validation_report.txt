@@ -1,0 +1,6 @@
+Seed: 20260711
+Assets generated: 75
+Validation errors: 0
+Domain counts: {"ASM": 15, "BDY": 17, "LOG": 10, "PNT": 11, "STP": 13, "UTL": 9}
+Status counts: {"DECOMMISSIONED": 1, "OPERATING": 68, "OUT_OF_SERVICE": 1, "STANDBY": 2, "UNDER_MAINTENANCE": 3}
+All validation checks passed.
